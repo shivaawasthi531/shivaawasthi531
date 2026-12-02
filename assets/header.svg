@@ -1,131 +1,117 @@
-<div align="center">
+<svg width="1000" height="300" viewBox="0 0 1000 300" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#05070a"/><stop offset="1" stop-color="#0d1117"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="50%" cy="100%" r="60%">
+    <stop offset="0" stop-color="#3ddc97" stop-opacity=".25"/><stop offset="1" stop-color="#3ddc97" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="20%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#7c3aed" stop-opacity=".12"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow3" cx="80%" cy="40%" r="45%">
+    <stop offset="0" stop-color="#06b6d4" stop-opacity=".1"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="tail" gradientUnits="userSpaceOnUse" x1="-140" y1="0" x2="0" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/>
+  </linearGradient>
+  <linearGradient id="nameGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="0.4" stop-color="#e0e7ff"/>
+    <stop offset="0.7" stop-color="#a5b4fc"/>
+    <stop offset="1" stop-color="#818cf8"/>
+  </linearGradient>
+  <filter id="nameShadow" x="-10%" y="-20%" width="120%" height="150%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#7c3aed" flood-opacity=".4"/>
+    <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#3ddc97" flood-opacity=".2"/>
+  </filter>
+  <filter id="glowF">
+    <feGaussianBlur stdDeviation="2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
 
-<img src="https://raw.githubusercontent.com/shivaawasthi531/shivaawasthi531/main/assets/header.svg" width="100%" alt="Shiva Awasthi" />
+<style>
+  .tw{animation:tw 4s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.1}50%{opacity:.8}}
 
-<a href="https://github.com/shivaawasthi531">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3DDC97&center=true&vCenter=true&width=700&lines=Building+AI-integrated+production+platforms;MERN+%7C+FastAPI+%7C+LLMs+%7C+NLP;Ex-Intern+%40+Enginow;GSSoC+'26+Contributor" alt="Typing SVG" />
-</a>
+  .ss{opacity:0;animation:shoot 7s linear infinite}
+  @keyframes shoot{
+    0%{transform:rotate(28deg) translateX(0);opacity:0}
+    3%{opacity:1}
+    18%{transform:rotate(28deg) translateX(560px);opacity:0}
+    100%{transform:rotate(28deg) translateX(560px);opacity:0}
+  }
 
-<br/><br/>
+  .name{font:800 64px 'Segoe UI',Arial,sans-serif;letter-spacing:6px}
+  .sub{font:500 18px 'Segoe UI',Arial,sans-serif;letter-spacing:6px}
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=white)](https://shiva-portfolio-chi-sage.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiva-awasthi-659681372)
-[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivaawasthi531)
-[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivaawasthi531@gmail.com)
+  /* 9s loop: word by word reveal */
+  .w1{opacity:0;animation:w1 9s ease-in-out infinite}
+  .w2{opacity:0;animation:w2 9s ease-in-out infinite}
+  .ln,.st{opacity:0;animation:fin 9s ease-in-out infinite}
+  .st{animation-name:fin2}
 
-<br/>
+  @keyframes w1{
+    0%,4%{opacity:0;transform:translateY(16px)}
+    14%{opacity:1;transform:translateY(0)}
+    84%{opacity:1;transform:translateY(0)}
+    94%,100%{opacity:0;transform:translateY(-6px)}
+  }
+  @keyframes w2{
+    0%,20%{opacity:0;transform:translateY(16px)}
+    30%{opacity:1;transform:translateY(0)}
+    84%{opacity:1;transform:translateY(0)}
+    94%,100%{opacity:0;transform:translateY(-6px)}
+  }
+  @keyframes fin{
+    0%,36%{opacity:0}
+    46%{opacity:1}
+    84%{opacity:1}
+    94%,100%{opacity:0}
+  }
+  @keyframes fin2{
+    0%,44%{opacity:0}
+    56%{opacity:1}
+    84%{opacity:1}
+    94%,100%{opacity:0}
+  }
+</style>
 
-<img src="https://komarev.com/ghpvc/?username=shivaawasthi531&style=for-the-badge&color=3ddc97&labelColor=161b22&label=PROFILE+VIEWS" alt="Profile Views" />
+<rect width="1000" height="300" fill="url(#bg)"/>
+<rect width="1000" height="300" fill="url(#glow)"/>
+<rect width="1000" height="300" fill="url(#glow2)"/>
+<rect width="1000" height="300" fill="url(#glow3)"/>
 
-</div>
+<g fill="#fff">
+  <circle class="tw" cx="60" cy="40" r="1.2" style="animation-delay:0s"/>
+  <circle class="tw" cx="150" cy="90" r="1" style="animation-delay:.7s"/>
+  <circle class="tw" cx="240" cy="30" r="1.5" style="animation-delay:1.4s"/>
+  <circle class="tw" cx="330" cy="70" r="1" style="animation-delay:2.1s"/>
+  <circle class="tw" cx="420" cy="35" r="1.2" style="animation-delay:2.8s"/>
+  <circle class="tw" cx="520" cy="85" r="1" style="animation-delay:.4s"/>
+  <circle class="tw" cx="610" cy="30" r="1.5" style="animation-delay:1.1s"/>
+  <circle class="tw" cx="700" cy="75" r="1" style="animation-delay:1.8s"/>
+  <circle class="tw" cx="790" cy="40" r="1.2" style="animation-delay:2.5s"/>
+  <circle class="tw" cx="880" cy="95" r="1" style="animation-delay:3.2s"/>
+  <circle class="tw" cx="950" cy="35" r="1.5" style="animation-delay:.9s"/>
+  <circle class="tw" cx="90" cy="200" r="1" style="animation-delay:1.6s"/>
+  <circle class="tw" cx="200" cy="260" r="1.2" style="animation-delay:2.3s"/>
+  <circle class="tw" cx="310" cy="220" r="1" style="animation-delay:3s"/>
+  <circle class="tw" cx="660" cy="250" r="1.2" style="animation-delay:.2s"/>
+  <circle class="tw" cx="770" cy="215" r="1" style="animation-delay:1.3s"/>
+  <circle class="tw" cx="870" cy="265" r="1.5" style="animation-delay:2.6s"/>
+  <circle class="tw" cx="960" cy="210" r="1" style="animation-delay:3.4s"/>
+</g>
 
----
+<g transform="translate(100,0)"><g class="ss" style="animation-delay:0s"><line x1="-140" y1="0" x2="0" y2="0" stroke="url(#tail)" stroke-width="1.5" stroke-linecap="round"/><circle r="2" fill="#fff" filter="url(#glowF)"/></g></g>
+<g transform="translate(380,-10)"><g class="ss" style="animation-delay:2.3s"><line x1="-140" y1="0" x2="0" y2="0" stroke="url(#tail)" stroke-width="1.5" stroke-linecap="round"/><circle r="2" fill="#fff" filter="url(#glowF)"/></g></g>
+<g transform="translate(650,0)"><g class="ss" style="animation-delay:4.6s"><line x1="-140" y1="0" x2="0" y2="0" stroke="url(#tail)" stroke-width="1.5" stroke-linecap="round"/><circle r="2" fill="#fff" filter="url(#glowF)"/></g></g>
 
-## 👨‍💻 About Me
+<!-- Name: word by word -->
+<text class="name w1" x="482" y="150" text-anchor="end" fill="url(#nameGrad)" filter="url(#nameShadow)">SHIVA</text>
+<text class="name w2" x="518" y="150" text-anchor="start" fill="url(#nameGrad)" filter="url(#nameShadow)">AWASTHI</text>
 
-I'm a **Full-Stack & AI Engineer** who builds production-ready, AI-integrated platforms at the intersection of **NLP, LLMs** and **modern web architectures**. I like turning messy real-world problems into fast, scalable, user-friendly products.
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<p>🎓 <b>B.Tech CSE</b> @ K.R. Mangalam University</p>
-<p>💼 <b>Ex-Full Stack Developer Intern</b> @ Enginow</p>
-<p>🌱 <b>GSSoC '26</b> Contributor</p>
-</td>
-<td width="50%" valign="top">
-<p>🚀 <b>Building</b> <a href="https://verexa-omega.vercel.app/">Verexa</a>, fake-job detector with 98.83% accuracy</p>
-<p>🧠 <b>Learning</b> DSA, System Design and scalable backends</p>
-<p>📫 <b>Open to</b> internships, SWE roles and freelance work</p>
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-<table width="100%">
-<tr>
-<td width="18%" align="right"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=js,ts,python,java,kotlin&theme=dark" alt="Languages" /></td>
-</tr>
-<tr>
-<td align="right"><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" alt="Frontend" /></td>
-</tr>
-<tr>
-<td align="right"><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Backend" /></td>
-</tr>
-<tr>
-<td align="right"><b>Database</b></td>
-<td><img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,firebase&theme=dark" alt="Database" /></td>
-</tr>
-<tr>
-<td align="right"><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,docker,vercel,linux,vscode&theme=dark" alt="Tools" /></td>
-</tr>
-</table>
-
----
-
-## 🚀 Featured Projects
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3>🛡️ Verexa</h3>
-<p>AI platform for fake/scam job detection and ATS resume scoring. TF-IDF on 28k+ job postings, LLM inference via Groq, resume parsing with spaCy.</p>
-<p><sub><code>Next.js</code> · <code>FastAPI</code> · <code>Groq</code> · <code>scikit-learn</code> · <code>spaCy</code></sub></p>
-<p><a href="https://verexa-omega.vercel.app/">Live ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>🧑‍💼 HIRE Plus</h3>
-<p>AI-powered hiring platform connecting recruiters and candidates with smart matching algorithms.</p>
-<p><sub><code>React</code> · <code>Node.js</code> · <code>MongoDB</code> · <code>AI</code></sub></p>
-<p><a href="https://github.com/shivaawasthi531/REPO-NAME">Code ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>👜 BFLG India</h3>
-<p>Production e-commerce site for Bijendar Fancy Leather Goods with admin dashboard, offers management, trending items and Indian-market SEO.</p>
-<p><sub><code>Next.js</code> · <code>MongoDB</code> · <code>Mongoose</code> · <code>Vercel</code></sub></p>
-<p><a href="https://bflgindia.com/">Live ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>📞 Suraksha Shield</h3>
-<p>Privacy-first scam call detection Android app with on-device speech-to-text, ML risk scoring and metadata-only storage (no raw audio stored).</p>
-<p><sub><code>Capacitor</code> · <code>FastAPI</code> · <code>Vosk STT</code> · <code>SQLAlchemy</code> · <code>Java</code></sub></p>
-<p><a href="https://github.com/shivaawasthi531/Suraksha-">Code ↗</a></p>
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=shivaawasthi531&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&icon_color=3ddc97&title_color=ffffff&count_private=true" height="170" />
-<img src="https://streak-stats.demolab.com/?user=shivaawasthi531&theme=github-dark&hide_border=true&background=0d1117&ring=3ddc97&fire=3ddc97&currStreakLabel=ffffff" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivaawasthi531&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff" height="150" />
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivaawasthi531&bg_color=0d1117&color=ffffff&line=3ddc97&point=ffffff&area=true&area_color=3ddc97&hide_border=true" width="100%" />
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Let's build something together
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&color=8B949E&center=true&vCenter=true&width=600&lines=Open+to+collaborations+%26+opportunities" />
-
-</div>
+<line class="ln" x1="440" y1="172" x2="560" y2="172" stroke="#3ddc97" stroke-width="2" stroke-linecap="round"/>
+<text class="sub st" x="500" y="210" text-anchor="middle" fill="#8b949e">FULL-STACK · AI/ML · OPEN SOURCE</text>
+</svg>
