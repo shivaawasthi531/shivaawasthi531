@@ -1,15 +1,19 @@
+<div align="center">
 
+<img src="https://raw.githubusercontent.com/shivaawasthi531/shivaawasthi531/main/assets/header.svg" width="100%" alt="Shiva Awasthi"/>
 
-# Shiva Awasthi
+<a href="https://github.com/shivaawasthi531">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+AI-integrated+production+platforms;MERN+%7C+FastAPI+%7C+LLMs+%7C+NLP;Ex-Intern+%40+Enginow;GSSoC+'26+Contributor" alt="Typing SVG" />
+</a>
 
-**Full-Stack Developer · MERN · AI/ML · Open Source**
-
-*Ex-Intern @ Enginow · GSSoC '26 Contributor · B.Tech CSE @ K.R. Mangalam University*
+<br/><br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://shiva-portfolio-chi-sage.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiva-awasthi-659681372)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivaawasthi531)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivaawasthi531@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=shivaawasthi531&style=for-the-badge&color=00f7ff&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -17,88 +21,121 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full-Stack & AI Engineer** specializing in building production-ready, AI-integrated platforms. I love working at the intersection of **NLP, LLMs**, and **modern web architectures**. Currently building [Verexa](https://verexa-omega.vercel.app) — an AI-powered fake job detection platform with 98.83% accuracy.
+I'm a **Full-Stack & AI Engineer** building production-ready, AI-integrated platforms at the intersection of **NLP, LLMs** and **modern web architectures**.
 
-- 🔭 Currently working on **Verexa** (Next.js 15 + FastAPI + scikit-learn)
-- 🌱 Contributing to open source via **GSSoC '26**
-- 📍 Delhi NCR, India
+```yaml
+name: Shiva Awasthi
+role: Full-Stack & AI Engineer
+founder: Rudraksh Solutionz
+education: B.Tech CSE @ K.R. Mangalam University
+experience: Ex-Intern @ Enginow
+open_source: GSSoC '26 Contributor
+building: Verexa (98.83% accuracy fake-job detector)
+focus: [MERN, FastAPI, LLMs, NLP, Android]
+open_to: Internships, SWE roles, freelance projects
+```
+
+- 🚀 Building [**Verexa**](https://verexa-omega.vercel.app), AI-powered fake job detection
+- 🏢 Founder, [**Rudraksh Solutionz**](https://rudrakshsolutionz.com), web solutions agency
+- 🧠 Grinding DSA + system design for product-company roles
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Core**
+<div align="center">
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,mongodb,python,fastapi,tailwind,docker,git,github,vercel,java,kotlin,firebase,postgres,redis,linux&perline=10" />
 
-**AI / ML**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Languages & Tools**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-
-
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Stack | Live |
-|--------|-------|------|
-| 🛡️ **Verexa** — AI Fake Job Detector (98.83% acc, SMOTE pipeline, ATS scoring) | Next.js · FastAPI · scikit-learn · SerpAPI | [verexa-omega.vercel.app](https://verexa-omega.vercel.app) |
-| 🔮 **Astrovia** – AI Palm Reading + Vedic Kundli App (FAISS vector search, Cloudflare AI) | React Native · FastAPI · PostgreSQL | [GitHub](https://github.com/shivaawasthi531/Astrovia) |
-| 🏥 **Haritaki** — AI Healthcare Platform (NLP chatbot, medicine verification) | React · Node.js · MongoDB · NLP | [hari-taki-deploy.vercel.app](https://hari-taki-deploy.vercel.app/) |
-| 🔒 **Data Policy Agent** — GDPR/CCPA ML compliance engine | FastAPI · Python · scikit-learn · Railway | [Live](https://data-policy-agent-production-8d93.up.railway.app) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ Verexa
+AI platform for **fake/scam job detection** + ATS resume scoring. TF-IDF on 28k+ job postings, LLM inference via Groq, resume parsing with spaCy.
+
+`Next.js` `FastAPI` `Groq` `scikit-learn` `spaCy`
+
+[🌐 Live Demo](https://verexa-omega.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧑‍💼 HIRE Plus
+AI-powered hiring platform connecting recruiters and candidates.
+
+`React` `Node.js` `MongoDB` `AI`
+
+[💻 Repo](https://github.com/shivaawasthi531/REPO-NAME)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 👜 BFLG India
+Production e-commerce site for Bijendar Fancy Leather Goods with admin dashboard, offers, trending items and Indian-market SEO.
+
+`Next.js` `MongoDB` `Mongoose` `Vercel`
+
+[🌐 Live Site](https://bflgindia.com)
+
+</td>
+<td width="50%" valign="top">
+
+### 📞 Suraksha Shield
+Privacy-first **scam call detection** Android app. On-device speech-to-text, ML risk scoring, metadata only, no raw audio stored.
+
+`Capacitor` `FastAPI` `Vosk STT` `SQLAlchemy` `Java`
+
+[💻 Repo](https://github.com/shivaawasthi531/Suraksha-)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 💼 Experience
+## 📊 GitHub Stats
 
-**Full Stack Developer Intern** — *Enginow* (Jan–Feb 2026)
-> Architected course platform serving 1K+ daily users · React + Tailwind · 30% faster load times
+<div align="center">
 
-**Open Source Contributor** — *GSSoC '26* (2026–Present)
-> Bug fixes, features & documentation for GirlScript Summer of Code projects
+<img src="https://github-readme-stats.vercel.app/api?username=shivaawasthi531&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" height="170" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shivaawasthi531&theme=tokyonight&hide_border=true&background=0d1117" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivaawasthi531&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="150" />
 
-**MERN Stack Developer** — *Freelance* (2025–Present)
-> AI job portal with 500+ active students · React + FastAPI microservices
+<br/>
 
----
+<img src="https://github-profile-trophy.vercel.app/?username=shivaawasthi531&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" />
 
-## 🏆 Certifications
+</div>
 
-- 🏦 **JPMorgan Chase & Co. — Software Engineering Job Simulation** — *Forage* `May 2026`
-  > Apache Maven, Kafka event-driven pipelines, RESTful APIs with Spring Boot & JPA
+## 🧊 3D Contribution Graph
 
-- ☁️ **Building a Secure Data Future: Exploring Cloud with Azure** — *Microsoft | US Embassy* `Apr 2026`
-  > Azure cloud architecture, compute & storage, identity management, cloud-native design patterns
-- **𝗔𝗜 𝗕𝘂𝗶𝗹𝗱𝗲𝗿'𝘀 𝗠𝗶𝘅𝗲𝗿** - Delhi , **Master union** deploying 2 agents ,neural network , 'june 2026'
-- 🔐 **Cybersecurity** — Node Quest, IIIT Delhi
-- 🤖 **ML & Deep Learning** — IIT Delhi · AMD · Unsloth AI
-- ⛓️ **Blockchain Fundamentals** — Microsoft · Avalanche Team
+<div align="center">
 
----
+<img src="https://raw.githubusercontent.com/shivaawasthi531/shivaawasthi531/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
 
+<img src="https://raw.githubusercontent.com/shivaawasthi531/shivaawasthi531/output/github-snake-dark.svg" width="100%" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivaawasthi531&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="100%" />
+
+</div>
 
 ---
 
 <div align="center">
-  <i>Let's build something amazing — reach out anytime!</i><br><br>
-  <a href="mailto:shivaawasthi531@gmail.com">📧 shivaawasthi531@gmail.com</a> · <a href="tel:+919211758805">📱 +91 92117 58805</a>
+
+### 🤝 Let's build something together
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&color=B57BFF&center=true&vCenter=true&width=600&lines=%22Ship+fast.+Learn+faster.%22;Open+to+collaborations+%26+opportunities+%F0%9F%9A%80" />
+
+<img src="https://raw.githubusercontent.com/shivaawasthi531/shivaawasthi531/main/assets/header.svg" width="100%" />
+
 </div>
