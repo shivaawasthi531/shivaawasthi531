@@ -23,33 +23,19 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full-Stack & AI Engineer** building production-ready, AI-integrated platforms at the intersection of **NLP, LLMs** and **modern web architectures**. I turn complex problems into scalable, user-centric products.
-
-```ts
-const shiva = {
-  name: "Shiva Awasthi",
-  role: "Full-Stack & AI Engineer",
-  education: "B.Tech CSE @ K.R. Mangalam University",
-  experience: "Ex-Intern @ Enginow",
-  openSource: "GSSoC '26 Contributor",
-  stack: ["MERN", "FastAPI", "LLMs", "NLP", "Android"],
-  openTo: ["Internships", "SWE roles", "Freelance"],
-};
-```
+I'm a **Full-Stack & AI Engineer** who builds production-ready, AI-integrated platforms at the intersection of **NLP, LLMs** and **modern web architectures**. I like turning messy real-world problems into fast, scalable, user-friendly products.
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top" align="center">
-<h4>🚀 Building</h4>
-<p><a href="https://verexa-omega.vercel.app/">Verexa</a><br/>AI fake-job detector &amp; ATS scorer<br/>(98.83% accuracy)</p>
+<td width="50%" valign="top">
+<p>🎓 <b>B.Tech CSE</b> @ K.R. Mangalam University</p>
+<p>💼 <b>Ex-Full Stack Developer Intern</b> @ Enginow</p>
+<p>🌱 <b>GSSoC '26</b> Contributor</p>
 </td>
-<td width="33%" valign="top" align="center">
-<h4>🧠 Learning</h4>
-<p>DSA, System Design<br/>&amp; scalable backend architecture<br/>for product-company roles</p>
-</td>
-<td width="33%" valign="top" align="center">
-<h4>💡 Contributing</h4>
-<p>Open-source via GSSoC '26<br/>Building tools that solve<br/>real-world problems</p>
+<td width="50%" valign="top">
+<p>🚀 <b>Building</b> <a href="https://verexa-omega.vercel.app/">Verexa</a>, fake-job detector with 98.83% accuracy</p>
+<p>🧠 <b>Learning</b> DSA, System Design and scalable backends</p>
+<p>📫 <b>Open to</b> internships, SWE roles and freelance work</p>
 </td>
 </tr>
 </table>
@@ -58,9 +44,28 @@ const shiva = {
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,mongodb,python,fastapi,tailwind,docker,git,github,vercel,java,kotlin,firebase,postgres,redis,linux&perline=10&theme=dark" alt="Tech Stack" />
-</div>
+<table width="100%">
+<tr>
+<td width="18%" align="right"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=js,ts,python,java,kotlin&theme=dark" alt="Languages" /></td>
+</tr>
+<tr>
+<td align="right"><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" alt="Frontend" /></td>
+</tr>
+<tr>
+<td align="right"><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Backend" /></td>
+</tr>
+<tr>
+<td align="right"><b>Database</b></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,firebase&theme=dark" alt="Database" /></td>
+</tr>
+<tr>
+<td align="right"><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,docker,vercel,linux,vscode&theme=dark" alt="Tools" /></td>
+</tr>
+</table>
 
 ---
 
@@ -70,51 +75,29 @@ const shiva = {
 <tr>
 <td width="50%" valign="top">
 <h3>🛡️ Verexa</h3>
-<p>AI platform for fake/scam job detection + ATS resume scoring. TF-IDF on 28k+ job postings, LLM inference via Groq, resume parsing with spaCy.</p>
-<p>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" />
-</p>
-<a href="https://verexa-omega.vercel.app/"><img src="https://img.shields.io/badge/🌐_Live_Demo-3ddc97?style=for-the-badge&labelColor=161b22" /></a>
+<p>AI platform for fake/scam job detection and ATS resume scoring. TF-IDF on 28k+ job postings, LLM inference via Groq, resume parsing with spaCy.</p>
+<p><sub><code>Next.js</code> · <code>FastAPI</code> · <code>Groq</code> · <code>scikit-learn</code> · <code>spaCy</code></sub></p>
+<p><a href="https://verexa-omega.vercel.app/">Live ↗</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>🧑‍💼 HIRE Plus</h3>
 <p>AI-powered hiring platform connecting recruiters and candidates with smart matching algorithms.</p>
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/AI-8A2BE2?style=flat-square" />
-</p>
-<a href="https://github.com/shivaawasthi531/REPO-NAME"><img src="https://img.shields.io/badge/💻_Source_Code-3ddc97?style=for-the-badge&labelColor=161b22" /></a>
+<p><sub><code>React</code> · <code>Node.js</code> · <code>MongoDB</code> · <code>AI</code></sub></p>
+<p><a href="https://github.com/shivaawasthi531/REPO-NAME">Code ↗</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3>👜 BFLG India</h3>
-<p>Production e-commerce site for Bijendar Fancy Leather Goods with full admin dashboard, offers management, trending items and Indian-market SEO.</p>
-<p>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-</p>
-<a href="https://bflgindia.com/"><img src="https://img.shields.io/badge/🌐_Live_Site-3ddc97?style=for-the-badge&labelColor=161b22" /></a>
+<p>Production e-commerce site for Bijendar Fancy Leather Goods with admin dashboard, offers management, trending items and Indian-market SEO.</p>
+<p><sub><code>Next.js</code> · <code>MongoDB</code> · <code>Mongoose</code> · <code>Vercel</code></sub></p>
+<p><a href="https://bflgindia.com/">Live ↗</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>📞 Suraksha Shield</h3>
 <p>Privacy-first scam call detection Android app with on-device speech-to-text, ML risk scoring and metadata-only storage (no raw audio stored).</p>
-<p>
-<img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Vosk_STT-555555?style=flat-square" />
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-</p>
-<a href="https://github.com/shivaawasthi531/Suraksha-"><img src="https://img.shields.io/badge/💻_Source_Code-3ddc97?style=for-the-badge&labelColor=161b22" /></a>
+<p><sub><code>Capacitor</code> · <code>FastAPI</code> · <code>Vosk STT</code> · <code>SQLAlchemy</code> · <code>Java</code></sub></p>
+<p><a href="https://github.com/shivaawasthi531/Suraksha-">Code ↗</a></p>
 </td>
 </tr>
 </table>
@@ -143,7 +126,7 @@ const shiva = {
 
 <div align="center">
 
-## 🤝 Let's build something together
+### 🤝 Let's build something together
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&color=8B949E&center=true&vCenter=true&width=600&lines=Open+to+collaborations+%26+opportunities" />
 
