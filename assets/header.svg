@@ -46,10 +46,10 @@
   .name{font:800 64px 'Segoe UI',Arial,sans-serif;letter-spacing:6px}
   .sub{font:500 18px 'Segoe UI',Arial,sans-serif;letter-spacing:6px}
 
-  /* 9s loop: word by word reveal */
-  .w1{opacity:0;animation:w1 9s ease-in-out infinite}
-  .w2{opacity:0;animation:w2 9s ease-in-out infinite}
-  .ln,.st{opacity:0;animation:fin 9s ease-in-out infinite}
+  /* 5s loop: word by word reveal */
+  .w1{opacity:0;animation:w1 5s ease-in-out infinite}
+  .w2{opacity:0;animation:w2 5s ease-in-out infinite}
+  .ln,.st{opacity:0;animation:fin 5s ease-in-out infinite}
   .st{animation-name:fin2}
 
   @keyframes w1{
