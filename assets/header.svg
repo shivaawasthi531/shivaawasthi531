@@ -23,7 +23,6 @@
   </linearGradient>
   <filter id="nameShadow" x="-10%" y="-20%" width="120%" height="150%">
     <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#7c3aed" flood-opacity=".4"/>
-    <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#3ddc97" flood-opacity=".2"/>
   </filter>
   <filter id="glowF">
     <feGaussianBlur stdDeviation="2" result="b"/>
@@ -46,7 +45,6 @@
   .name{font:800 64px 'Segoe UI',Arial,sans-serif;letter-spacing:6px}
   .sub{font:500 18px 'Segoe UI',Arial,sans-serif;letter-spacing:6px}
 
-  /* 5s loop: word by word reveal */
   .w1{opacity:0;animation:w1 5s ease-in-out infinite}
   .w2{opacity:0;animation:w2 5s ease-in-out infinite}
   .ln,.st{opacity:0;animation:fin 5s ease-in-out infinite}
@@ -108,7 +106,6 @@
 <g transform="translate(380,-10)"><g class="ss" style="animation-delay:2.3s"><line x1="-140" y1="0" x2="0" y2="0" stroke="url(#tail)" stroke-width="1.5" stroke-linecap="round"/><circle r="2" fill="#fff" filter="url(#glowF)"/></g></g>
 <g transform="translate(650,0)"><g class="ss" style="animation-delay:4.6s"><line x1="-140" y1="0" x2="0" y2="0" stroke="url(#tail)" stroke-width="1.5" stroke-linecap="round"/><circle r="2" fill="#fff" filter="url(#glowF)"/></g></g>
 
-<!-- Name: word by word -->
 <text class="name w1" x="482" y="150" text-anchor="end" fill="url(#nameGrad)" filter="url(#nameShadow)">SHIVA</text>
 <text class="name w2" x="518" y="150" text-anchor="start" fill="url(#nameGrad)" filter="url(#nameShadow)">AWASTHI</text>
 
