@@ -34,7 +34,6 @@ I'm a **Full-Stack & AI Engineer** who builds production-ready, AI-integrated pl
     </td>
     <td width="50%" valign="top" style="padding: 20px; border-left: 1px solid #30363d; background-color: #161b22;">
       <p style="margin: 0 0 10px 0; font-size: 16px;">🚀 <b>Building</b> <a href="https://verexa-omega.vercel.app/" style="color: #3ddc97; text-decoration: none;">Verexa</a>, fake-job detector with 98.83% accuracy</p>
-      <p style="margin: 0 0 10px 0; font-size: 16px;">🧠 <b>Learning</b> DSA, System Design and scalable backends</p>
       <p style="margin: 0; font-size: 16px;">📫 <b>Open to</b> internships, SWE roles and freelance work</p>
     </td>
   </tr>
