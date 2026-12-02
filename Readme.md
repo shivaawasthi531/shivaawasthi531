@@ -3,17 +3,17 @@
 <img src="https://raw.githubusercontent.com/shivaawasthi531/shivaawasthi531/main/assets/header.svg" width="100%" alt="Shiva Awasthi"/>
 
 <a href="https://github.com/shivaawasthi531">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+AI-integrated+production+platforms;MERN+%7C+FastAPI+%7C+LLMs+%7C+NLP;Ex-Intern+%40+Enginow;GSSoC+'26+Contributor" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3DDC97&center=true&vCenter=true&width=700&lines=Building+AI-integrated+production+platforms;MERN+%7C+FastAPI+%7C+LLMs+%7C+NLP;Ex-Intern+%40+Enginow;GSSoC+'26+Contributor" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://shiva-portfolio-chi-sage.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiva-awasthi-659681372)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivaawasthi531)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivaawasthi531@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=white)](https://shiva-portfolio-chi-sage.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiva-awasthi-659681372)
+[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivaawasthi531)
+[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivaawasthi531@gmail.com)
 
-<img src="https://komarev.com/ghpvc/?username=shivaawasthi531&style=for-the-badge&color=00f7ff&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=shivaawasthi531&style=for-the-badge&color=3ddc97&labelColor=161b22&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -45,7 +45,7 @@ open_to: Internships, SWE roles, freelance projects
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,mongodb,python,fastapi,tailwind,docker,git,github,vercel,java,kotlin,firebase,postgres,redis,linux&perline=10" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,mongodb,python,fastapi,tailwind,docker,git,github,vercel,java,kotlin,firebase,postgres,redis,linux&perline=10&theme=dark" />
 
 </div>
 
@@ -106,13 +106,9 @@ Privacy-first **scam call detection** Android app. On-device speech-to-text, ML 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shivaawasthi531&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" height="170" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shivaawasthi531&theme=tokyonight&hide_border=true&background=0d1117" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivaawasthi531&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="150" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=shivaawasthi531&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" />
+<img src="https://github-readme-stats.vercel.app/api?username=shivaawasthi531&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&icon_color=3ddc97&title_color=ffffff&count_private=true" height="170" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shivaawasthi531&theme=github-dark&hide_border=true&background=0d1117&ring=3ddc97&fire=3ddc97&currStreakLabel=ffffff" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivaawasthi531&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff" height="150" />
 
 </div>
 
@@ -120,11 +116,11 @@ Privacy-first **scam call detection** Android app. On-device speech-to-text, ML 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shivaawasthi531/shivaawasthi531/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/shivaawasthi531/shivaawasthi531/main/profile-3d-contrib/profile-night-green.svg" width="100%" />
 
 <img src="https://raw.githubusercontent.com/shivaawasthi531/shivaawasthi531/output/github-snake-dark.svg" width="100%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivaawasthi531&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivaawasthi531&bg_color=0d1117&color=ffffff&line=3ddc97&point=ffffff&area=true&area_color=3ddc97&hide_border=true" width="100%" />
 
 </div>
 
@@ -134,8 +130,6 @@ Privacy-first **scam call detection** Android app. On-device speech-to-text, ML 
 
 ### 🤝 Let's build something together
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&color=B57BFF&center=true&vCenter=true&width=600&lines=%22Ship+fast.+Learn+faster.%22;Open+to+collaborations+%26+opportunities+%F0%9F%9A%80" />
-
-<img src="https://raw.githubusercontent.com/shivaawasthi531/shivaawasthi531/main/assets/header.svg" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&color=8B949E&center=true&vCenter=true&width=600&lines=Open+to+collaborations+%26+opportunities" />
 
 </div>
